@@ -1,0 +1,612 @@
+index,user_input,retrieved_contexts,response,reference,faithfulness,answer_relevancy,context_precision,context_recall
+0,What is the primary function of the heart?,"2
+The heart
+The heart is a muscle.  
+It pumps blood to the 
+head and the body. 
+It is about the size of 
+your ﬁst and sits just 
+to the left of the 
+middle of your chest.,2
+The heart
+The heart is a muscle.  
+It pumps blood to the 
+head and the body. 
+It is about the size of 
+your ﬁst and sits just 
+to the left of the 
+middle of your chest.,2
+The heart
+The heart is a muscle.  
+It pumps blood to the 
+head and the body. 
+It is about the size of 
+your ﬁst and sits just 
+to the left of the 
+middle of your chest.",The primary function of the heart is to pump blood to the head and the body.,The heart is a muscle that pumps blood to the head and the rest of the body.,0.0,0.9999999999999996,0.9999999999666667,1.0
+1,How many chambers does the heart have and what are they called?,"3
+RIGHT 
+ATRIUM
+LEFT 
+ATRIUM
+The heart is 
+asymmetrical. It is
+made up of 4 
+chambers. The top 2 
+chambers are
+called the atria. The
+atria collect blood
+returning to the
+heart. The atria then
+dump the blood into
+the ventricles.,3
+RIGHT 
+ATRIUM
+LEFT 
+ATRIUM
+The heart is 
+asymmetrical. It is
+made up of 4 
+chambers. The top 2 
+chambers are
+called the atria. The
+atria collect blood
+returning to the
+heart. The atria then
+dump the blood into
+the ventricles.,3
+RIGHT 
+ATRIUM
+LEFT 
+ATRIUM
+The heart is 
+asymmetrical. It is
+made up of 4 
+chambers. The top 2 
+chambers are
+called the atria. The
+atria collect blood
+returning to the
+heart. The atria then
+dump the blood into
+the ventricles.","The heart has 4 chambers, with the top 2 chambers called the atria.",The heart has four chambers: two atria (right and left) and two ventricles (right and left).,1.0,0.8419963281139775,0.9999999999666667,0.0
+2,What is the role of the right ventricle?,"7
+The right ventricle 
+pumps blood to 
+the lungs where 
+the blood picks 
+up oxygen.
+RIGHT VENTRICLE 
+LUNGS,7
+The right ventricle 
+pumps blood to 
+the lungs where 
+the blood picks 
+up oxygen.
+RIGHT VENTRICLE 
+LUNGS,7
+The right ventricle 
+pumps blood to 
+the lungs where 
+the blood picks 
+up oxygen.
+RIGHT VENTRICLE 
+LUNGS",The role of the right ventricle is to pump blood to the lungs where the blood picks up oxygen.,The right ventricle pumps blood to the lungs where the blood picks up oxygen.,1.0,0.8653528316828868,0.9999999999666667,1.0
+3,What happens to blood in the left ventricle?,"11
+So:
+1)   Blood with lower oxygen content collects in the  
+right atrium.
+2)  The right ventricle pumps blood to the lungs 
+where it picks up oxygen.
+3) Oxygen-rich blood collects in the left atrium.
+4)  The left ventricle pumps oxygen-rich blood to 
+the head and the rest of the body.,11
+So:
+1)   Blood with lower oxygen content collects in the  
+right atrium.
+2)  The right ventricle pumps blood to the lungs 
+where it picks up oxygen.
+3) Oxygen-rich blood collects in the left atrium.
+4)  The left ventricle pumps oxygen-rich blood to 
+the head and the rest of the body.,11
+So:
+1)   Blood with lower oxygen content collects in the  
+right atrium.
+2)  The right ventricle pumps blood to the lungs 
+where it picks up oxygen.
+3) Oxygen-rich blood collects in the left atrium.
+4)  The left ventricle pumps oxygen-rich blood to 
+the head and the rest of the body.",The left ventricle pumps oxygen-rich blood to the head and the rest of the body.,The left ventricle pumps oxygen-rich blood through the aortic valve into the aorta and out to the body.,1.0,0.673241857639344,0.9999999999666667,1.0
+4,What are coronary arteries?,"Arteries and
+Coronary Arteries
+Arteries and
+Coronary Arteries,Arteries and
+Coronary Arteries
+Arteries and
+Coronary Arteries,Arteries and
+Coronary Arteries
+Arteries and
+Coronary Arteries",Coronary arteries are blood vessels that supply oxygen-rich blood to the heart muscle.,Coronary arteries supply blood to the heart muscle itself.,0.5,0.812648514618983,0.0,0.0
+5,What is atherosclerosis?,"20
+BLOOD 
+ATHEROSCLEROTIC LESION
+These fa/t_ty streaks may become more advanced  
+atherosclerotic lesions in the presence of risk 
+factors such as smoking, high blood pressure, 
+obesity, high cholesterol, and physical inactivity. 
+The fa/t_ty streaks may then progress to atheromas 
+and /f_ibroatheromas, which are more “advanced 
+lesions” and are often referred to as plaque.,20
+BLOOD 
+ATHEROSCLEROTIC LESION
+These fa/t_ty streaks may become more advanced  
+atherosclerotic lesions in the presence of risk 
+factors such as smoking, high blood pressure, 
+obesity, high cholesterol, and physical inactivity. 
+The fa/t_ty streaks may then progress to atheromas 
+and /f_ibroatheromas, which are more “advanced 
+lesions” and are often referred to as plaque.,20
+BLOOD 
+ATHEROSCLEROTIC LESION
+These fa/t_ty streaks may become more advanced  
+atherosclerotic lesions in the presence of risk 
+factors such as smoking, high blood pressure, 
+obesity, high cholesterol, and physical inactivity. 
+The fa/t_ty streaks may then progress to atheromas 
+and /f_ibroatheromas, which are more “advanced 
+lesions” and are often referred to as plaque.","Atherosclerosis is the progression of fa/t_ty streaks into more advanced lesions in the presence of risk factors such as smoking, high blood pressure, obesity, high cholesterol, and physical inactivity.",Atherosclerosis is the buildup of fatty streaks and plaque inside the artery walls that restrict blood flow.,1.0,0.7422608918759771,0.9999999999666667,1.0
+6,What causes a complete blockage of an artery?,"22
+The total blockage of the artery may occur due 
+to: a) the buildup of plaque, b) the formation of a 
+blood clot on the plaque, or c) the plaque 
+rupturing and causing a larger blood clot to form. 
+The complete blockage of the artery is called an 
+occlusion.
+BLOOD FLOW
+OCCLUSION,22
+The total blockage of the artery may occur due 
+to: a) the buildup of plaque, b) the formation of a 
+blood clot on the plaque, or c) the plaque 
+rupturing and causing a larger blood clot to form. 
+The complete blockage of the artery is called an 
+occlusion.
+BLOOD FLOW
+OCCLUSION,22
+The total blockage of the artery may occur due 
+to: a) the buildup of plaque, b) the formation of a 
+blood clot on the plaque, or c) the plaque 
+rupturing and causing a larger blood clot to form. 
+The complete blockage of the artery is called an 
+occlusion.
+BLOOD FLOW
+OCCLUSION","The buildup of plaque, the formation of a blood clot on the plaque, or the plaque rupturing and causing a larger blood clot to form.","A complete blockage can occur due to plaque buildup, blood clot formation on plaque, or plaque rupture leading to a larger clot.",0.75,0.5490819166890762,0.9999999999666667,1.0
+7,What is ischemia?,"23
+What happens if an artery 
+becomes completely blocked? 
+An artery that is completely 
+blocked has no blood ﬂowing through 
+it. If the heart muscle does not 
+receive blood, then it does not 
+receive nutrients and oxygen. 
+When the heart does not receive 
+LACK OF 
+BLOOD FLOW BLOCKAGE
+oxygen, it experiences ischemia. This may result 
+in heart pain (angina) or a heart a/t_tack. Ischemia, 
+if prolonged and severe enough, may cause a 
+portion of the heart muscle to die (heart a/t_tack).,23
+What happens if an artery 
+becomes completely blocked? 
+An artery that is completely 
+blocked has no blood ﬂowing through 
+it. If the heart muscle does not 
+receive blood, then it does not 
+receive nutrients and oxygen. 
+When the heart does not receive 
+LACK OF 
+BLOOD FLOW BLOCKAGE
+oxygen, it experiences ischemia. This may result 
+in heart pain (angina) or a heart a/t_tack. Ischemia, 
+if prolonged and severe enough, may cause a 
+portion of the heart muscle to die (heart a/t_tack).,23
+What happens if an artery 
+becomes completely blocked? 
+An artery that is completely 
+blocked has no blood ﬂowing through 
+it. If the heart muscle does not 
+receive blood, then it does not 
+receive nutrients and oxygen. 
+When the heart does not receive 
+LACK OF 
+BLOOD FLOW BLOCKAGE
+oxygen, it experiences ischemia. This may result 
+in heart pain (angina) or a heart a/t_tack. Ischemia, 
+if prolonged and severe enough, may cause a 
+portion of the heart muscle to die (heart a/t_tack).",Ischemia is when the heart does not receive enough oxygen due to a lack of blood flow.,Ischemia occurs when the heart muscle does not receive enough oxygen due to reduced or blocked blood flow.,1.0,0.9999993841994534,0.9999999999666667,1.0
+8,What are common symptoms of a heart attack?,"24
+What are some symptoms of a 
+possible heart a/t_tack?
+• Angina, or heart pain, usually felt as a pressure, ache,   
+  tightness, squeezing, or burning sensation under the 
+  breastbone and often extending to the neck, jaw, 
+  shoulders, or down the arm (most frequently the left arm)
+• Nausea
+• Shortness of breath and/or sweating
+Interestingly, people who have diabetes may not “feel” 
+angina in the same way and, consequently, have a greater  
+risk of experiencing a “silent” or unrecognized heart a/t_tack.,24
+What are some symptoms of a 
+possible heart a/t_tack?
+• Angina, or heart pain, usually felt as a pressure, ache,   
+  tightness, squeezing, or burning sensation under the 
+  breastbone and often extending to the neck, jaw, 
+  shoulders, or down the arm (most frequently the left arm)
+• Nausea
+• Shortness of breath and/or sweating
+Interestingly, people who have diabetes may not “feel” 
+angina in the same way and, consequently, have a greater  
+risk of experiencing a “silent” or unrecognized heart a/t_tack.,24
+What are some symptoms of a 
+possible heart a/t_tack?
+• Angina, or heart pain, usually felt as a pressure, ache,   
+  tightness, squeezing, or burning sensation under the 
+  breastbone and often extending to the neck, jaw, 
+  shoulders, or down the arm (most frequently the left arm)
+• Nausea
+• Shortness of breath and/or sweating
+Interestingly, people who have diabetes may not “feel” 
+angina in the same way and, consequently, have a greater  
+risk of experiencing a “silent” or unrecognized heart a/t_tack.","Common symptoms of a heart attack include angina (heart pain), nausea, shortness of breath, and sweating.","Symptoms include chest pressure or pain, nausea, shortness of breath, sweating, and pain extending to the arm, neck, or jaw.",1.0,0.9913264017123926,0.9999999999666667,1.0
+9,Why is diabetes a major risk factor for heart disease?,"45
+Without the key (insulin), the sugar cannot get out of 
+the bloodstream and into the working cells. The sugar 
+builds up in the blood, and the working cells get hungry. 
+This is what happens in diabetes: the body cannot  
+move sugar from the blood into the cells. 
+Diabetes is a major risk factor for cardiovascular 
+disease. It is estimated that half of all diabetes 
+patients have some form of coronary heart disease 
+prior to being diagnosed with diabetes. Approximately 
+80% eventually die of cardiovascular disease.,45
+Without the key (insulin), the sugar cannot get out of 
+the bloodstream and into the working cells. The sugar 
+builds up in the blood, and the working cells get hungry. 
+This is what happens in diabetes: the body cannot  
+move sugar from the blood into the cells. 
+Diabetes is a major risk factor for cardiovascular 
+disease. It is estimated that half of all diabetes 
+patients have some form of coronary heart disease 
+prior to being diagnosed with diabetes. Approximately 
+80% eventually die of cardiovascular disease.,45
+Without the key (insulin), the sugar cannot get out of 
+the bloodstream and into the working cells. The sugar 
+builds up in the blood, and the working cells get hungry. 
+This is what happens in diabetes: the body cannot  
+move sugar from the blood into the cells. 
+Diabetes is a major risk factor for cardiovascular 
+disease. It is estimated that half of all diabetes 
+patients have some form of coronary heart disease 
+prior to being diagnosed with diabetes. Approximately 
+80% eventually die of cardiovascular disease.","Diabetes is a major risk factor for heart disease because the body cannot move sugar from the blood into the cells, leading to sugar buildup in the blood. This can result in cardiovascular complications and increase the likelihood of developing coronary heart disease.","Diabetes prevents sugar from entering cells, leading to high blood sugar levels and significantly increasing cardiovascular disease risk.",1.0,0.9802401522218431,0.9999999999666667,0.0
+10,What is metabolic syndrome?,"46
+4. Metabolic syndrome
+Metabolic syndrome aﬀects 1 of every 3 Americans (1 of 
+every 2 people over age 60). Individuals who have at least 
+3 of the following criteria are considered to have this  
+condition: 
+1) Large waistline
+2) Elevated triglyceride levels
+3) Low HDL-cholesterol
+4) High blood pressure
+5) Elevated fasting blood glucose levels
+Those with metabolic syndrome are at increased risk for 
+heart a/t_tack, stroke or even death.,46
+4. Metabolic syndrome
+Metabolic syndrome aﬀects 1 of every 3 Americans (1 of 
+every 2 people over age 60). Individuals who have at least 
+3 of the following criteria are considered to have this  
+condition: 
+1) Large waistline
+2) Elevated triglyceride levels
+3) Low HDL-cholesterol
+4) High blood pressure
+5) Elevated fasting blood glucose levels
+Those with metabolic syndrome are at increased risk for 
+heart a/t_tack, stroke or even death.,46
+4. Metabolic syndrome
+Metabolic syndrome aﬀects 1 of every 3 Americans (1 of 
+every 2 people over age 60). Individuals who have at least 
+3 of the following criteria are considered to have this  
+condition: 
+1) Large waistline
+2) Elevated triglyceride levels
+3) Low HDL-cholesterol
+4) High blood pressure
+5) Elevated fasting blood glucose levels
+Those with metabolic syndrome are at increased risk for 
+heart a/t_tack, stroke or even death.","Metabolic syndrome is a condition that affects 1 out of every 3 Americans (1 out of every 2 people over age 60) and is characterized by having at least 3 of the following criteria: large waistline, elevated triglyceride levels, low HDL-cholesterol, high blood pressure, and elevated fasting blood glucose levels. People with metabolic syndrome are at increased risk for heart attack, stroke, or even death.","Metabolic syndrome is diagnosed when a person has at least three conditions such as large waistline, high triglycerides, low HDL, high blood pressure, or high fasting glucose.",1.0,0.8416158644554804,0.9999999999666667,1.0
+11,Why is hypertension called the 'silent killer'?,"52
+people with high blood 
+pressure do not realize 
+they have it. No wonder
+hypertension is called 
+the “silent killer.”
+If a lot of resistance is created by either  
+the blood or the artery wall, then there is 
+more pressure as the blood travels through 
+the artery. If it takes more energy to get the 
+blood through the arteries, then your heart 
+has to work harder with each beat. Most,52
+people with high blood 
+pressure do not realize 
+they have it. No wonder
+hypertension is called 
+the “silent killer.”
+If a lot of resistance is created by either  
+the blood or the artery wall, then there is 
+more pressure as the blood travels through 
+the artery. If it takes more energy to get the 
+blood through the arteries, then your heart 
+has to work harder with each beat. Most,52
+people with high blood 
+pressure do not realize 
+they have it. No wonder
+hypertension is called 
+the “silent killer.”
+If a lot of resistance is created by either  
+the blood or the artery wall, then there is 
+more pressure as the blood travels through 
+the artery. If it takes more energy to get the 
+blood through the arteries, then your heart 
+has to work harder with each beat. Most",Hypertension is called the 'silent killer' because most people with high blood pressure do not realize they have it.,"Hypertension often has no noticeable symptoms, yet it increases the risk of heart disease and stroke.",1.0,0.9654677333659817,0.9999999999666667,1.0
+12,What lifestyle factors contribute to hypertension?,"53
+What contributes to hypertension?
+Several factors may contribute to hypertension  
+and cardiovascular disease. These include:
+ Excess dietary salt
+ Excess alcohol intake 
+ Stress
+ Age
+ Genetics and family history
+ Obesity
+ Physical inactivity
+ High saturated fat diet,53
+What contributes to hypertension?
+Several factors may contribute to hypertension  
+and cardiovascular disease. These include:
+ Excess dietary salt
+ Excess alcohol intake 
+ Stress
+ Age
+ Genetics and family history
+ Obesity
+ Physical inactivity
+ High saturated fat diet,53
+What contributes to hypertension?
+Several factors may contribute to hypertension  
+and cardiovascular disease. These include:
+ Excess dietary salt
+ Excess alcohol intake 
+ Stress
+ Age
+ Genetics and family history
+ Obesity
+ Physical inactivity
+ High saturated fat diet","Excess alcohol intake, stress, obesity, physical inactivity, and high saturated fat diet.","Contributing factors include excess salt intake, alcohol consumption, stress, obesity, physical inactivity, and high saturated fat diets.",1.0,0.6714027915906352,0.9999999999666667,1.0
+13,How does smoking harm the cardiovascular system?,"34
+2. What about smoking?
+Don’t do it. Smoking is bad for the entire  
+cardiovascular system because it:
+A) Introduces carbon monoxide into the body
+B) Lowers the “good” HDL-cholesterol
+C) damages the lining of the arteries,34
+2. What about smoking?
+Don’t do it. Smoking is bad for the entire  
+cardiovascular system because it:
+A) Introduces carbon monoxide into the body
+B) Lowers the “good” HDL-cholesterol
+C) damages the lining of the arteries,34
+2. What about smoking?
+Don’t do it. Smoking is bad for the entire  
+cardiovascular system because it:
+A) Introduces carbon monoxide into the body
+B) Lowers the “good” HDL-cholesterol
+C) damages the lining of the arteries","Smoking harms the cardiovascular system by introducing carbon monoxide into the body, lowering the ""good"" HDL-cholesterol, and damaging the lining of the arteries.","Smoking introduces carbon monoxide, lowers good HDL cholesterol, damages artery linings, and increases blood clot formation.",1.0,0.9309216401662616,0.9999999999666667,0.6
+14,What is the recommended amount of aerobic exercise for adults?,"77
+20-30 
+minutes
+a day, 
+5 days 
+a week
+2. Amount and 
+regularity of 
+exercise
+The U.S. Surgeon 
+General recommends 
+that healthy adults 
+exercise 20 to 30 
+minutes, 5 days 
+a week.,77
+20-30 
+minutes
+a day, 
+5 days 
+a week
+2. Amount and 
+regularity of 
+exercise
+The U.S. Surgeon 
+General recommends 
+that healthy adults 
+exercise 20 to 30 
+minutes, 5 days 
+a week.,77
+20-30 
+minutes
+a day, 
+5 days 
+a week
+2. Amount and 
+regularity of 
+exercise
+The U.S. Surgeon 
+General recommends 
+that healthy adults 
+exercise 20 to 30 
+minutes, 5 days 
+a week.","The recommended amount of aerobic exercise for adults is 20 to 30 minutes, 5 days a week.","Adults should exercise aerobically for 20 to 30 minutes a day, five days a week.",1.0,1.0,0.9999999999666667,1.0
+15,What are examples of aerobic exercise?,"76
+Aerobic exercise does  
+not necessarily require 
+special equipment or a 
+health club membership.
+Aerobic exercises are 
+those that require a 
+lot of oxygen. These 
+exercises include  
+walking, jogging, cycling, 
+swimming, cross-country 
+skiing, or rowing.,76
+Aerobic exercise does  
+not necessarily require 
+special equipment or a 
+health club membership.
+Aerobic exercises are 
+those that require a 
+lot of oxygen. These 
+exercises include  
+walking, jogging, cycling, 
+swimming, cross-country 
+skiing, or rowing.,76
+Aerobic exercise does  
+not necessarily require 
+special equipment or a 
+health club membership.
+Aerobic exercises are 
+those that require a 
+lot of oxygen. These 
+exercises include  
+walking, jogging, cycling, 
+swimming, cross-country 
+skiing, or rowing.","Examples of aerobic exercise include walking, jogging, cycling, swimming, cross-country skiing, and rowing.","Examples include walking, jogging, cycling, swimming, rowing, and cross-country skiing.",1.0,0.9829999098279749,0.9999999999666667,1.0
+16,What are monounsaturated fats and why are they recommended?,"94
+MONOUNSATURATED FAT
+POLYUNSATURATED FAT
+Fats
+Not all fats are bad.   
+Monounsaturated fats are “good” 
+fats. Examples of monounsaturated
+fats include olive and canola oils, 
+peanut bu/t_ter, and nuts.
+              Polyunsaturated fats are 
+“acceptable” fats. Examples of 
+polyunsaturated fats include 
+margarine made with corn or  
+saﬄower oils and some nuts.,94
+MONOUNSATURATED FAT
+POLYUNSATURATED FAT
+Fats
+Not all fats are bad.   
+Monounsaturated fats are “good” 
+fats. Examples of monounsaturated
+fats include olive and canola oils, 
+peanut bu/t_ter, and nuts.
+              Polyunsaturated fats are 
+“acceptable” fats. Examples of 
+polyunsaturated fats include 
+margarine made with corn or  
+saﬄower oils and some nuts.,94
+MONOUNSATURATED FAT
+POLYUNSATURATED FAT
+Fats
+Not all fats are bad.   
+Monounsaturated fats are “good” 
+fats. Examples of monounsaturated
+fats include olive and canola oils, 
+peanut bu/t_ter, and nuts.
+              Polyunsaturated fats are 
+“acceptable” fats. Examples of 
+polyunsaturated fats include 
+margarine made with corn or  
+saﬄower oils and some nuts.","Monounsaturated fats are ""good"" fats that include olive and canola oils, peanut butter, and nuts. They are recommended because they are considered healthy fats.","Monounsaturated fats are healthy fats found in olive oil, canola oil, nuts, and peanut butter that support heart health.",0.6666666666666666,0.9999999999999997,0.9999999999666667,1.0
+17,What is angioplasty?,"106
+Angioplasty
+Angioplasty is a procedure by which the  
+cardiologist inserts a balloon catheter over a  
+thin wire across a blockage of a coronary artery.
+CATHETER BALLOON
+GUIDEWIRE,106
+Angioplasty
+Angioplasty is a procedure by which the  
+cardiologist inserts a balloon catheter over a  
+thin wire across a blockage of a coronary artery.
+CATHETER BALLOON
+GUIDEWIRE,106
+Angioplasty
+Angioplasty is a procedure by which the  
+cardiologist inserts a balloon catheter over a  
+thin wire across a blockage of a coronary artery.
+CATHETER BALLOON
+GUIDEWIRE",Angioplasty is a procedure by which the cardiologist inserts a balloon catheter over a thin wire across a blockage of a coronary artery.,Angioplasty is a procedure in which a balloon catheter is inserted into a blocked coronary artery and inflated to compress plaque and restore blood flow.,1.0,0.9999993695774405,0.9999999999666667,1.0
+18,What is the purpose of a coronary stent?,"109
+Stents
+In most instances, the cardiologist may decide to 
+insert a stent inside the coronary artery. The stent, 
+usually made of stainless steel or other (cobalt chro-
+mium or platinum) metal alloys, functions as a scaﬀold 
+to hold open the inside of the coronary artery.
+STENT,109
+Stents
+In most instances, the cardiologist may decide to 
+insert a stent inside the coronary artery. The stent, 
+usually made of stainless steel or other (cobalt chro-
+mium or platinum) metal alloys, functions as a scaﬀold 
+to hold open the inside of the coronary artery.
+STENT,109
+Stents
+In most instances, the cardiologist may decide to 
+insert a stent inside the coronary artery. The stent, 
+usually made of stainless steel or other (cobalt chro-
+mium or platinum) metal alloys, functions as a scaﬀold 
+to hold open the inside of the coronary artery.
+STENT",The purpose of a coronary stent is to function as a scaffold to hold open the inside of the coronary artery.,A stent acts as a scaffold to hold open a coronary artery after angioplasty and reduce the risk of re-occlusion.,1.0,0.9999994898184803,0.9999999999666667,0.0
+19,What lifestyle changes are recommended after a heart procedure?,"120
+What should I do after my heart 
+procedure?
+Your doctor will manage your care very closely. Generally, the 
+cardiologist may recommend that you:
+• quit smoking
+• take a beta blocker drug (after a heart attack)
+• discuss a cholesterol treatment plan with your physician
+• take a daily enteric-coated aspirin (81 mg or greater)   
+   unless you have other medical complications
+• keep strict control of diabetes 
+• follow a “heart-healthy diet” and begin a basic exercise
+  program, mainly walking. Always follow your doctor’s 
+  recommendations.,120
+What should I do after my heart 
+procedure?
+Your doctor will manage your care very closely. Generally, the 
+cardiologist may recommend that you:
+• quit smoking
+• take a beta blocker drug (after a heart attack)
+• discuss a cholesterol treatment plan with your physician
+• take a daily enteric-coated aspirin (81 mg or greater)   
+   unless you have other medical complications
+• keep strict control of diabetes 
+• follow a “heart-healthy diet” and begin a basic exercise
+  program, mainly walking. Always follow your doctor’s 
+  recommendations.,120
+What should I do after my heart 
+procedure?
+Your doctor will manage your care very closely. Generally, the 
+cardiologist may recommend that you:
+• quit smoking
+• take a beta blocker drug (after a heart attack)
+• discuss a cholesterol treatment plan with your physician
+• take a daily enteric-coated aspirin (81 mg or greater)   
+   unless you have other medical complications
+• keep strict control of diabetes 
+• follow a “heart-healthy diet” and begin a basic exercise
+  program, mainly walking. Always follow your doctor’s 
+  recommendations.","The recommended lifestyle changes after a heart procedure include quitting smoking, taking prescribed medications, discussing a cholesterol treatment plan with your physician, taking a daily enteric-coated aspirin (unless you have other medical complications), keeping strict control of diabetes, following a ""heart-healthy diet"", and beginning a basic exercise program, mainly walking.","Patients are advised to quit smoking, take prescribed medications, control diabetes, follow a heart-healthy diet, and begin a regular walking exercise program.",1.0,0.977711878753007,0.9999999999666667,0.8
